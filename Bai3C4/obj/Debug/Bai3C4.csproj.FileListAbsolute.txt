@@ -1,0 +1,10 @@
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\bin\Debug\Bai3C4.exe.config
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\bin\Debug\Bai3C4.exe
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\bin\Debug\Bai3C4.pdb
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\obj\Debug\Bai3C4.csproj.AssemblyReference.cache
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\obj\Debug\Bai3C4.Form1.resources
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\obj\Debug\Bai3C4.Properties.Resources.resources
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\obj\Debug\Bai3C4.csproj.GenerateResource.cache
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\obj\Debug\Bai3C4.csproj.CoreCompileInputs.cache
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\obj\Debug\Bai3C4.exe
+D:\HK2025-2026\HK2\Lập trình.net\Bai3C4\obj\Debug\Bai3C4.pdb

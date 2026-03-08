@@ -1,0 +1,10 @@
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\bin\Debug\Bài2C4.exe.config
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\bin\Debug\Bài2C4.exe
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\bin\Debug\Bài2C4.pdb
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\obj\Debug\Bài2C4.csproj.AssemblyReference.cache
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\obj\Debug\Bài2C4.frmdayso.resources
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\obj\Debug\Bài2C4.Properties.Resources.resources
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\obj\Debug\Bài2C4.csproj.GenerateResource.cache
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\obj\Debug\Bài2C4.csproj.CoreCompileInputs.cache
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\obj\Debug\Bài2C4.exe
+D:\HK2025-2026\HK2\Lập trình.net\Bài2C4\obj\Debug\Bài2C4.pdb
