@@ -1,0 +1,11 @@
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frm1.resources
+D:\HK2025-2026\HK2\Lập trình.net\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Frmtinhtong.resources
